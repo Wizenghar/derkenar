@@ -9,7 +9,7 @@ VENV="$DATA/derkenar/venv"
 BIN="$VENV/bin"
 HOST_NAME="com.derkenar.host"
 CHROME_ID="kaojphbbnooepbdnhhfmjdgcgmomhgna"   # manifest.json'daki "key" alanından türetilir
-FIREFOX_ID="derkenar@local"
+FIREFOX_ID="derkenar@wizenghar.github.io"
 
 say() { printf '\033[1;34m==>\033[0m %s\n' "$*"; }
 warn() { printf '\033[1;33m!!\033[0m %s\n' "$*"; }
