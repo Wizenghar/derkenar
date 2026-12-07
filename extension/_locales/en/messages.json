@@ -1,0 +1,41 @@
+{
+  "extName": {
+    "message": "Derkenar"
+  },
+  "extDescription": {
+    "message": "Saves the selected text or the whole page to your folder as a clean document, using the Derkenar app."
+  },
+  "actionTitle": {
+    "message": "Derkenar: save page/selection (Alt+Shift+S)"
+  },
+  "cmdSaveFile": {
+    "message": "Save selection or page to a separate file"
+  },
+  "cmdSaveAppend": {
+    "message": "Add selection or page to the single file"
+  },
+  "menuSaveFile": {
+    "message": "Save to separate file"
+  },
+  "menuSaveAppend": {
+    "message": "Add to single file"
+  },
+  "errNoAccess": {
+    "message": "This page cannot be accessed (the browser's own pages can't be saved)."
+  },
+  "errSaveTitle": {
+    "message": "Derkenar: could not save"
+  },
+  "errUnknown": {
+    "message": "Unknown error"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "errNoHostTitle": {
+    "message": "Derkenar app not found"
+  },
+  "errNoHost": {
+    "message": "The native host is not installed. Run ./install.sh in the derkenar folder."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "version": "0.1.0",
+  "description": "__MSG_extDescription__",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1kn8NCiETdn8IxDOgQRnILdQMnjXx7FFfpRxjq68nSTg72AuUg2mamiV4Gd8QXRuc5GCduvHYbBSg5ZK8oYemKjtZVmzgnGi9zX+a/0VTWs+K/OhlOHvRIDxJetbHIg4+f64KkrmkyerWOpC0FBd01xpAfELqM1NbnNPyubqYwcxbJWMpPoF7BM/DS3/PwzLtD6s3cGoRY1B8egwI6iHUThEutyrWgwki/h8GmjHQ44tfvbI61Zghxg4Mpv3NDDkBINN42vJW0JD39roKhlbgcpGPCJsmcbQXgzh3ZqHBZxkTt36lTej1/2/UBPMWADgXNTlBiQ0WsRFxmaKLIOCmwIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "notifications"
+  ],
+  "commands": {
+    "save-file": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "__MSG_cmdSaveFile__"
+    },
+    "save-append": {
+      "suggested_key": {
+        "default": "Alt+Shift+A"
+      },
+      "description": "__MSG_cmdSaveAppend__"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "derkenar@local",
+      "strict_min_version": "121.0"
+    }
+  },
+  "default_locale": "en"
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "derkenar"
+version = "0.1.0"
+description = "Seçili metni veya web sayfasını klasöre temiz Markdown/metin olarak kaydeder"
+requires-python = ">=3.11"
+dependencies = ["trafilatura>=2.0", "markdownify>=0.13", "beautifulsoup4>=4.12", "lxml", "PyQt6>=6.5"]
+
+[project.scripts]
+derkenar = "derkenar.cli:main"
+derkenar-host = "derkenar.native_host:main"
+
+[tool.setuptools]
+packages = ["derkenar", "derkenar.ui"]

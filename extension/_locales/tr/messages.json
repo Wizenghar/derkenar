@@ -1,0 +1,41 @@
+{
+  "extName": {
+    "message": "Derkenar"
+  },
+  "extDescription": {
+    "message": "Seçili metni veya sayfanın tamamını Derkenar programıyla klasörünüze temiz bir belge olarak kaydeder."
+  },
+  "actionTitle": {
+    "message": "Derkenar: sayfayı/seçimi kaydet (Alt+Shift+S)"
+  },
+  "cmdSaveFile": {
+    "message": "Seçimi veya sayfayı ayrı dosyaya kaydet"
+  },
+  "cmdSaveAppend": {
+    "message": "Seçimi veya sayfayı tek dosyaya ekle"
+  },
+  "menuSaveFile": {
+    "message": "Ayrı dosyaya kaydet"
+  },
+  "menuSaveAppend": {
+    "message": "Tek dosyaya ekle"
+  },
+  "errNoAccess": {
+    "message": "Bu sayfaya erişilemiyor (tarayıcının kendi sayfaları kaydedilemez)."
+  },
+  "errSaveTitle": {
+    "message": "Derkenar: kaydedilemedi"
+  },
+  "errUnknown": {
+    "message": "Bilinmeyen hata"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "errNoHostTitle": {
+    "message": "Derkenar programı bulunamadı"
+  },
+  "errNoHost": {
+    "message": "Native host kurulu değil. derkenar klasöründe ./install.sh çalıştırın."
+  }
+}
