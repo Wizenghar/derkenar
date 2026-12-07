@@ -10,6 +10,7 @@ rm -f "$HOME/.local/bin/derkenar" \
       "$DATA/applications/derkenar-file.desktop" \
       "$DATA/applications/derkenar-append.desktop" \
       "$CONF/autostart/derkenar.desktop"
+[ -f /usr/lib/mozilla/native-messaging-hosts/com.derkenar.host.json ] && sudo rm -f /usr/lib/mozilla/native-messaging-hosts/com.derkenar.host.json
 find "$CONF" "$HOME/.mozilla" -path '*ative*essaging*osts/com.derkenar.host.json' -delete 2>/dev/null
 rm -rf "$DATA/derkenar/venv"
 if command -v kwriteconfig6 >/dev/null; then

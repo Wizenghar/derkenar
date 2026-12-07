@@ -86,9 +86,21 @@ EOF
 }
 FF_LINE="\"allowed_extensions\": [\"$FIREFOX_ID\"]"
 CR_LINE="\"allowed_origins\": [\"chrome-extension://$CHROME_ID/\"]"
-# Firefox: yeni XDG konumu ve (varsa) eski konum
-[ -d "$CONF/mozilla" ] && write_host "$CONF/mozilla/native-messaging-hosts" "$FF_LINE"
-[ -d "$HOME/.mozilla" ] && write_host "$HOME/.mozilla/native-messaging-hosts" "$FF_LINE"
+# Firefox: köprü dosyalarını sadece ~/.mozilla/native-messaging-hosts ve sistem klasöründe arar
+# (profil ~/.config/mozilla'ya taşınmış olsa bile; Mozilla bug 2005167). ~/.mozilla'yı kendimiz
+# oluşturmuyoruz, çünkü Firefox profil konumuna karar verirken ona bakabilir. Bu durumda
+# sistem genelindeki klasörü kullanıyoruz (sudo gerekir).
+if [ -d "$HOME/.mozilla" ]; then
+    write_host "$HOME/.mozilla/native-messaging-hosts" "$FF_LINE"
+elif [ -d "$CONF/mozilla" ]; then
+    TMP_HOST="$(mktemp -d)"
+    write_host "$TMP_HOST" "$FF_LINE" >/dev/null
+    say "Firefox köprüsü sistem klasörüne yazılıyor (sudo parolası istenebilir)"
+    sudo install -Dm644 "$TMP_HOST/$HOST_NAME.json" "/usr/lib/mozilla/native-messaging-hosts/$HOST_NAME.json"
+    echo "   /usr/lib/mozilla/native-messaging-hosts/$HOST_NAME.json"
+    rm -rf "$TMP_HOST"
+    rm -f "$CONF/mozilla/native-messaging-hosts/$HOST_NAME.json"   # Firefox burayı okumuyor
+fi
 for d in "google-chrome" "chromium" "BraveSoftware/Brave-Browser" "BraveSoftware/Brave-Origin" "vivaldi" "microsoft-edge"; do
     [ -d "$CONF/$d" ] && write_host "$CONF/$d/NativeMessagingHosts" "$CR_LINE"
 done
