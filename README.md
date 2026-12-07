@@ -77,3 +77,6 @@ Terminalden: `derkenar save [--mode file|append] [--clipboard]`, `derkenar tray`
 - Seçimi kaydetme, Wayland'daki birincil seçimi okur (`wl-paste --primary`). Bazı programlar (ör. bazı Electron uygulamaları) birincil seçimi desteklemez; bu programlarda metni kopyalayıp `derkenar save --clipboard` kullanın.
 - KDE kısayoluyla kaydedilen seçimlerde kaynak adresi her zaman bilinemez. Firefox'tan kopyalanan içerikte adres genelde bulunur. Adresin kesin kaydedilmesi için eklentiyi kullanın.
 - Wayland'de önizleme penceresi bazen odak almadan açılabilir; pencereye bir kez tıklamanız yeterli.
+
+## Lisans
+[MIT](LICENSE)
